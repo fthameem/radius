@@ -86,9 +86,10 @@ with their own Amika account.
 
 The Radius app ships with Amika's CLI and host daemon, so neither needs
 installing: on launch it places them under `~/.radius/tools` and registers this
-Mac's SSH key with Amika. A Mac started with `RADIUS_AMIKA_HOST=1` also makes
-itself reachable: Radius runs Amika's host daemon and creates the rig that
-stands for that Mac. Its files live under `~/.radius/amika/host`.
+Mac's SSH key with Amika. Every Mac signed in to Radius also makes itself
+reachable: Radius runs Amika's host daemon and creates the rig that stands for
+that Mac. Start Radius with `RADIUS_AMIKA_HOST=0` to keep a Mac unreachable. The
+host's files live under `~/.radius/amika/host`.
 
 ## See how each Mac is doing
 
